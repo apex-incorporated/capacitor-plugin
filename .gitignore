@@ -1,0 +1,12 @@
+node_modules/
+dist/
+*.tgz
+.DS_Store
+coverage/
+
+# Swift / Xcode build artifacts
+ios/.build/
+ios/.swiftpm/
+ios/DerivedData/
+ios/*.xcodeproj
+ios/*.xcworkspace
